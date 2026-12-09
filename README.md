@@ -483,20 +483,7 @@ Enterprise Power BI Analytics Solution/
 
 Aspiring Data & Business Analyst | SQL | Power BI | Python | Excel
 
-- GitHub: [Mostafa-Hassan-El-Sonbaty](https://github.com/Mostafa-Hassan-El-Sonbaty)
 - LinkedIn: [Connect with me](https://www.linkedin.com/in/mostafa-hassan-el-sonbaty/)
-
----
-
-## 🙌 Acknowledgments
-
-This project was completed as part of **Mini-Project 5** in the Professional Data Analyst track at the Digital Egypt Pioneers Initiative (DEPI).
-
-Special thanks to everyone who contributed to the learning experience and helped make this project possible.
-
-Dataset: Microsoft Sample Superstore.
-
-Navigation icons: Flaticon (free plan; attribution requirements apply).
 
 ---
 
